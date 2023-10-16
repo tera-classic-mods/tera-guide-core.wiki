@@ -1,3 +1,1 @@
-### Information / Информация
-
-#### Developers wiki here / Wiki для разработчика здесь: https://github.com/hsdn/tera-guide-core/wiki
+# Developers wiki here / Wiki для разработчика здесь: https://github.com/hsdn/tera-guide-core/wiki
